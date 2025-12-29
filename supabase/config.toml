@@ -1,0 +1,4 @@
+project_id = "eeoucprvdhdjsaqalsam"
+
+[functions.generate-idea]
+verify_jwt = false
